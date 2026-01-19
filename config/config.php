@@ -1,6 +1,6 @@
 <?php
 // Legyen-e debug
-define ("DEBUG",false);
+const DEBUG = false;
 
 
 // A MySQL adatbazis belepesi parameterei
