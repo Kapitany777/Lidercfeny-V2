@@ -1,0 +1,10 @@
+div.imageContainer
+{
+    text-align: center;
+}
+
+img.techImage
+{
+    border: none;
+    margin: 10px;
+}

@@ -1,0 +1,7 @@
+AddHandler application/x-httpd-php56 .php .php5
+
+RewriteEngine on
+ErrorDocument 404 /notfound.html
+RewriteCond %{HTTP_HOST} ^lidercfeny.hu$
+RewriteRule ^/?$ "http\:\/\/www\.lidercfeny\.hu\/" [R=301,L]
+

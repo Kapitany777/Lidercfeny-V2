@@ -1,0 +1,73 @@
+<?php
+session_start();
+
+include_once("include/inc_convert.php");
+include_once("include/inc_page.php");
+include_once("include/inc_user.php");
+
+$felh_id = Get_konvertalasa("felh_id");
+
+$page = new Page(__FILE__,"Alkotások listája kategóriánként");
+?>
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+
+<head>
+<?php $page->Charset(); ?>
+<link rel="stylesheet" href="felulet/main.css" type="text/css" />
+
+<?php $page->Title(); ?>
+</head>
+
+<body>
+
+<div id="container">
+
+<?php
+$page->Heading();
+$page->Menu();
+?>
+
+<div id="things">
+
+<div id="operation">
+
+<?php
+$page->Operations();
+?>
+
+</div>
+
+<div id="othercontent">
+
+<?php
+$page->OtherContents();
+?>
+
+</div>
+
+<div id="content">
+<h1></h1>
+
+<?php
+$u = new TUser($felh_id);
+
+$u->Articles_cat();
+
+$page->previousPage();
+?>
+
+</div>
+
+</div>
+
+<?php
+$page->Footer();
+?>
+
+</div>
+
+</body>
+</html>
