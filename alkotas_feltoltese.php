@@ -64,6 +64,16 @@ Ezek kategóriáinknak megfelelően lehetnek például novellák, versek, könyv
 nyitottak vagyunk minden egyéb lehetséges témára.
 </p>
 
+<p style="font-weight: bold">
+    Arra kérünk, hogy légy szíves, és ne küldj be az oldalra olyan műveket, amelyeket egy mesterséges intelligencia algoritmusokat használó program segítségével hoztál létre.
+    Tiszteljük meg egymást, a Lidércfény Online látogatóit azzal, hogy csak saját kútfőből származó alkotásokat teszünk itt közzé.
+</p>
+
+<p>
+    Az MI algoritmusokkal kapcsolatos álláspontunkat a következő cikkben olvashatod el:
+    <a href="alkotas_megjelenitese.php?cikk_id=13657" target="_blank">Amatőr irodalmi kiáltvány V1.0</a>.
+</p>
+
 <hr />
 
 <form action="alkotas_rogz.php" method="post" name="formalkotas" id="formalkotas" onsubmit="return Validate();">
